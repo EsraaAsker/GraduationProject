@@ -1,0 +1,122 @@
+.experiment-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* لمركزة العنوان */
+    padding: 30px;
+    font-family: sans-serif;
+    background-color: white;
+    min-height: 100vh;
+    box-sizing: border-box;
+    position: relative;
+  }
+  
+  .experiment-title {
+    color: #333;
+    margin-bottom: 40px;
+    font-size: 2.5em;
+  }
+  
+  .content-wrapper {
+    display: flex; /* عشان نرتب الجزء الشمال واليمين جنب بعض */
+    width: 40%; /* ممكن تعدلي النسبة دي عشان تتحكمي في عرض المربع الكبير */
+    max-width: 1200px; /* حد أقصى للعرض لو الشاشة كبيرة أوي */
+    height: 70vh; /* ممكن تعدلي النسبة دي عشان تتحكمي في ارتفاع المربع الكبير */
+    background-color: #e0f7fa; /* لون المربع الكبير */
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+    margin-left: 500px;
+  }
+  
+  .left-section {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 30%; /* ممكن تعدلي النسبة دي لعرض الجزء الشمال */
+    margin-right: 500px;
+    margin-top: -450px;
+    padding: 40px;
+  }
+  
+  .tools-box,
+  .chemical-box {
+    background-color: #f5f5f5;
+    color: #00bcd4;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2em;
+    box-shadow: 3px 3px 7px rgba(0, 0, 0, 0.15);
+    height: 150px; /* ممكن تعدلي الطول */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ 
+  }
+  
+  .right-section {
+    display: flex;
+    flex-direction: column; /* عشان مربع رفع الصورة والأزرار يكونوا تحت بعض */
+    width: 70%; /* ممكن تعدلي النسبة دي لعرض الجزء اليمين */
+    align-items: center; /* لمركزة العناصر أفقياً في الجزء اليمين */
+    justify-content: space-around; /* لتوزيع المساحة بين العناصر رأسيًا */
+    padding: 20px;
+  }
+  
+  .upload-image-box {
+    background-color: #f5f5f5;
+    color: #757575;
+    width: 80%; /* نسبة من عرض الجزء اليمين */
+    height: 60%; /* نسبة من ارتفاع الجزء اليمين */
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 1.4em;
+    box-shadow: 3px 3px 7px rgba(0, 0, 0, 0.15);
+    margin-left: 200px;
+    margin-top: 100px;
+  }
+  
+  .uploaded-image {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 12px;
+  }
+  
+  .buttons-section {
+    display: flex;
+    gap: 20px;
+    width: 80%; /* نسبة من عرض الجزء اليمين */
+    justify-content: center;
+  }
+  
+  .back-button,
+  .save-button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1.2em;
+    margin-top: 70px;
+    width: 100px;
+  }
+  
+  .back-button {
+    background-color: #4caf50;
+    margin-left: 550px;
+  }
+  
+  .save-button {
+    background-color: #2196f3;
+  }
+  
+  .back-button:hover,
+  .save-button:hover,
+  .upload-image-box:hover {
+    opacity: 0.85;
+  }

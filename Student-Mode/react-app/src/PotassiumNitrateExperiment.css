@@ -1,0 +1,229 @@
+/* ✅ شكل عام للتصميم */
+.experiment-layout {
+  display: flex;
+  height: 100vh;
+  font-family: 'Arial', sans-serif;
+  background-color: #ffffff;
+}
+
+/* ✅ البانل الأيسر */
+.left-panel {
+  width: 22%;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mode-switch {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.mode-switch img {
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+  border-radius: 50%;
+  border: 2px solid transparent;
+}
+
+.mode-switch img.active {
+  border-color: #3b82f6;
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.4);
+}
+
+.tools-box,
+.chemicals-box {
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  padding: 15px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.tools-box h3,
+.chemicals-box h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-align: center;
+  color: #111827;
+}
+
+/* ✅ أدوات السحب */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.tool-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  color: #111827;
+  cursor: grab;
+  user-select: none;
+}
+
+.tool-item:active {
+  cursor: grabbing;
+}
+
+.tool-item img {
+  width: 50px;
+  height: 50px;
+}
+
+/* ✅ البانل الأوسط */
+.center-panel {
+  width: 78%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+}
+
+.device-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 10px 0;
+  color: #111827;
+}
+
+.device-box {
+  background: #f1f5f9;
+  border-radius: 28px;
+  padding: 30px;
+  width: 100%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.device-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.device-container {
+  position: relative;
+  width: 50%;
+  min-height: 380px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.device-image {
+  width: 100%;
+  border-radius: 12px;
+  opacity: 0.95;
+  pointer-events: none;
+}
+
+/* ✅ مناطق الإفلات */
+.drop-section {
+  min-height: 80px;
+  border: 2px dashed transparent;
+  padding: 10px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.drop-section:hover {
+  background-color: #f0f9ff;
+  border-color: #60a5fa;
+}
+
+.dropped-label {
+  background-color: #dbeafe;
+  border-radius: 8px;
+  padding: 4px 8px;
+  margin: 4px 0;
+  font-size: 13px;
+  color: #1e3a8a;
+  font-weight: bold;
+}
+
+/* ✅ خطوات التجربة */
+.steps-box {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  width: 45%;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.steps-box h3 {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 16px;
+  color: #111827;
+}
+
+.steps-box ol {
+  list-style: none;
+  padding: 0;
+}
+
+.steps-box li {
+  margin-bottom: 10px;
+  padding: 10px;
+  font-size: 14.5px;
+  font-weight: bold;
+  border-radius: 12px;
+  background-color: #dbeafe;
+  color: #1e293b;
+  transition: all 0.3s ease;
+}
+
+.steps-box li.highlight {
+  background: #fef08a;
+  border: 2px solid #22c55e;
+}
+
+.step-index {
+  color: #1e40af;
+  margin-right: 5px;
+  font-weight: bold;
+}
+
+/* ✅ أزرار التحكم */
+.control-buttons {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 15px;
+  gap: 16px;
+  padding-right: 20px;
+}
+
+.control-buttons button {
+  padding: 10px 24px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.control-buttons .back {
+  background-color: #22c55e;
+  color: white;
+}
+
+.control-buttons .save {
+  background-color: #0ea5e9;
+  color: white;
+}
+
+/* ✅ تعليمات تحت الجهاز */
+.drag-text {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 14px;
+  color: #94a3b8;
+}
