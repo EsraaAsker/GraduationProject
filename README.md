@@ -28,7 +28,7 @@ A web platform for running chemistry experiments without a physical lab. A teach
 | ![Potassium nitrate experiment](docs/screenshots/06-student-potassium-nitrate.jpg) | ![Beer's Law simulation](docs/screenshots/09-demo-simulation.jpg) |
 | The potassium nitrate experiment (student mode) | The Beer's Law simulation |
 
-Screens 02 to 06 come from the project report. The frames from a recording of the platform running are in [Recorded demo](#recorded-demo) at the end.
+Screens 02 to 06 come from the project report. The Beer's Law frame above, and the two images under [Recorded demo](#recorded-demo) at the end, are frames from a recording of the platform running.
 
 ## What is in this repository
 
