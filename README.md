@@ -25,10 +25,10 @@ A web platform for running chemistry experiments without a physical lab. A teach
 | The subject map | Analytical Chemistry: Concentration, Beer's Law Lab, Acid-Base Solutions and Potassium Nitrate, each with Info and Play |
 | ![Tools of an experiment](docs/screenshots/04-teacher-tools.jpg) | ![Steps of an experiment](docs/screenshots/05-teacher-steps.jpg) |
 | Choosing the apparatus (teacher mode) | Defining the reaction steps (teacher mode) |
-| ![Potassium nitrate experiment](docs/screenshots/06-student-potassium-nitrate.jpg) | ![Beer's Law simulation](docs/screenshots/09-demo-simulation.jpg) |
-| The potassium nitrate experiment (student mode) | The Beer's Law simulation |
+| ![Potassium nitrate experiment](docs/screenshots/06-student-potassium-nitrate.jpg) | |
+| The potassium nitrate experiment (student mode) | |
 
-Screens 02 to 06 come from the project report. The Beer's Law frame above, and the two images under [Recorded demo](#recorded-demo) at the end, are frames from a recording of the platform running.
+Screens 02 to 06 come from the project report.
 
 ## What is in this repository
 
@@ -37,7 +37,7 @@ Screens 02 to 06 come from the project report. The Beer's Law frame above, and t
 | `Student-Mode/react-app/` | The student-mode app: React 19, TypeScript and Vite, with drag and drop built on the browser's native HTML5 drag events. It runs one experiment, the preparation of potassium nitrate, as a state machine over its eight steps, with a student/robot mode switch. |
 | `Student-Mode/react-app/src/Upload/` | The teacher-side "Experiment" screen with image upload, written as a component but not mounted in the app. |
 | `Design/` | The Adobe XD design exported as screens: home pages for teacher and student, sign up and login, the science map, the chemistry and physics sections, per-grade experiment, chemical and tool palettes, formula and simulation screens. |
-| `Graduation Project.xd`, also under `Design/` and `Graduation Project/` | The editable Adobe XD prototype, three identical copies. |
+| `Graduation Project.xd` | The editable Adobe XD prototype (one copy). |
 | `Teacher-Mode/react/myapp` | An empty submodule reference. The teacher-mode source is not stored in this repository. |
 | `Simulation/final-project/` | A Create React App scaffold for the simulation module. It has no app code yet. |
 | `Steps/` | Placeholder for experiment step assets. |
@@ -72,9 +72,3 @@ The written report and the full platform source (teacher mode, the Node and Expr
 ## Team
 
 A graduation project by eight students of the Computer and Systems Engineering Department, Al-Azhar University, supervised by Prof. Dr. Shehab Gamal El-Din.
-
-## Recorded demo
-
-![The platform running](docs/screenshots/07-demo-landing.jpg)
-
-![The student app running](docs/screenshots/08-demo-student-app.jpg)
